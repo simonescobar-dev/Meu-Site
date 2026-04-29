@@ -1,0 +1,51 @@
+* {
+    background-color: darkslategray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    display: block;
+}
+
+.container1 {
+    width: 95%;
+    height: 95%;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightslategray;
+}
+
+h1 {
+    padding-left: 10px;
+    color: beige;
+    background-color: lightslategray;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+}
+
+.container2 {
+    width: 95%;
+    height: 95%;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: lightslategray;
+}
+
+h3 {
+    padding-left: 10px;
+    color: cornsilk;
+    background-color: lightslategray;
+}
+
+p {
+    padding-left: 10px;
+    color: cornsilk;
+    background-color: lightslategray;
+}
